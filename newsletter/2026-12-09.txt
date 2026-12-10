@@ -1,0 +1,12 @@
+Veille bibliothèques et médiathèques - édition n°3 du 9 décembre 2026
+Eurométropole de Strasbourg · Service Expérimentation Innovation
+Période couverte : du 8 décembre 2026 06h00 au 9 décembre 2026 06h00 (Europe/Paris).
+
+• À la une : les bibliothèques publiques reconnues service essentiel dans l'UE, 67 000 établissements (LeCCRP, 8 décembre 2026) : https://leccrp.org/2026/12/08/les-bibliotheques-publiques-service-essentiel-dans-la-ue/
+• IFLA : lancement de « New Frontiers on Freedom of Expression » à Guadalajara (8 décembre 2026) : https://www.ifla.org/news/lanzamiento-de-new-frontiers-on-freedom-of-expression-en-guadalajara/
+• BBF : appel à candidatures « 1% artistique » pour la médiathèque Bovary à Ry (8 décembre 2026) : https://bbf.enssib.fr/le-fil-de-l-actu
+• Archimag : au Cese, l'IA au service de la gestion des connaissances (8 décembre 2026) : https://www.archimag.com/veille-documentation/2026/12/08/cese-ia-au-service-gestion-connaissances
+• Nouvel outil open source : PANAME (CNIL, Inria, PEReN, ANSSI) pour évaluer la confidentialité des modèles d'IA, gratuit (8 décembre 2026) : https://www.cnil.fr/fr/paname
+• Agenda : BnF DataLab jour 2 le 9 décembre, « De grandes histoires pour des p'tites oreilles » à Strasbourg le 9 décembre, « L'IA sait-elle chercher ? » à Bobigny le 11 décembre.
+
+Édition complète sur le site de la veille : https://testmedia-ems.github.io/veille-biblio/
