@@ -17,10 +17,10 @@ permalink: /tags/
     </div>
   </header>
 
-  <div class="notice">🏷️ <b>Index par tags :</b> cliquez sur un tag dans une édition pour arriver ici et retrouver toutes les éditions qui le comportent.</div>
+  <div class="notice">🏷️ <b>Index par tags :</b> cliquez sur un tag dans une édition pour arriver ici. Chaque tag liste désormais les <b>articles correspondants</b> de toutes les éditions (titre, extrait, date de l'édition) avec un lien direct pour les lire dans leur contexte.</div>
 
   <section class="theme" id="tags">
-    <div class="theme-head"><div class="bar"></div><div class="ico">🏷️</div><h2>Tous les tags <div class="hint">triés par ordre alphabétique</div></h2></div>
+    <div class="theme-head"><div class="bar"></div><div class="ico">🏷️</div><h2>Tous les tags <div class="hint">triés par ordre alphabétique · articles les plus récents en premier</div></h2></div>
     <div class="theme-body">
       {% assign sorted_tags = site.tags | sort %}
       <div class="tags">
@@ -29,14 +29,30 @@ permalink: /tags/
         {% endfor %}
       </div>
       {% for tag in sorted_tags %}
-      <article class="card" id="{{ tag[0] | slugify }}">
-        <div class="top"><span class="chip type-actu">Tag</span><span class="chip date">{{ tag[1] | size }} édition(s)</span></div>
-        <h3># {{ tag[0] }}</h3>
+      {% assign tname = tag[0] %}
+      {% assign posts = tag[1] | sort: 'date' | reverse %}
+      {% assign n = 0 %}
+      {% for post in posts %}{% for a in post.articles %}{% if a.tags contains tname %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}{% endfor %}
+      <article class="card" id="{{ tname | slugify }}">
+        <div class="top"><span class="chip type-actu">Tag</span><span class="chip date">{{ n }} article(s)</span><span class="chip date">{{ tag[1] | size }} édition(s)</span></div>
+        <h3># {{ tname }}</h3>
+        {% if n > 0 %}
+        <ul class="dig">
+          {% for post in posts %}
+          {% for a in post.articles %}
+          {% if a.tags contains tname %}
+          <li><a href="{{ post.url | relative_url }}#{{ a.anchor }}"><b>{{ a.title }}</b></a> <span class="chip date">édition du {{ post.date | date: "%d/%m/%Y" }}</span><br><span class="legend">{{ a.excerpt }}</span></li>
+          {% endif %}
+          {% endfor %}
+          {% endfor %}
+        </ul>
+        {% else %}
         <ul>
-          {% for post in tag[1] %}
+          {% for post in posts %}
           <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <span class="chip date">{{ post.date | date: "%d/%m/%Y" }}</span></li>
           {% endfor %}
         </ul>
+        {% endif %}
       </article>
       {% endfor %}
     </div>
