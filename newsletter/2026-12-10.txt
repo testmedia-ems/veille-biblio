@@ -1,0 +1,13 @@
+Veille bibliothèques et médiathèques - édition n°2 du 10 décembre 2026
+Eurométropole de Strasbourg · Service Expérimentation Innovation
+Fenêtre de collecte : du 9 décembre 2026 06h00 au 10 décembre 2026 06h00 (Europe/Paris).
+
+• À la une : EBLIDA prolonge jusqu'au 11 décembre 2026 son enquête européenne sur le plaidoyer des bibliothèques publiques. Pensez à y répondre : https://eblida.org/news/have-your-say-european-libraries-advocacy-survey-2026/
+• L'Abes lance l'appel à projets 2027 pour le signalement rétrospectif dans le Sudoc et Calames (dossiers à déposer avant le 31 janvier 2027) : https://fil.abes.fr/2026/12/09/signalement-retrospectif-dans-le-sudoc-et-calames-lancement-de-lappel-a-projets-2027/
+• Archimag publie un retour d'expérience sur la veille augmentée par IA (RAG) : interroger ses notes et dossiers en langage naturel : https://www.archimag.com/veille-documentation/2026/12/09/veille-ia-fait-parler-documents
+• OCLC publie les mises à jour de décembre 2026 de CONTENTdm (nouvelle version), WorldShare Record Manager et Acquisitions, CapiraMobile et Connexion : https://help.oclc.org/Metadata_Services/CONTENTdm_new_version/CONTENTdm_new_version_release_notes_and_known_issues/2026_CONTENTdm_new_version_release_notes/CONTENTdm_new_version_release_notes_9_December_2026
+• Données ouvertes : le jeu national « adresses des bibliothèques publiques » n'a pas été actualisé dans la fenêtre (dernière mise à jour le 18 août 2026) : https://www.data.gouv.fr/datasets/adresses-des-bibliotheques-publiques-2
+• À Strasbourg, la médiathèque Elsau est installée provisoirement au centre social et culturel de l'Elsau jusqu'en 2027 : https://www.strasbourg.eu/lieu/-/entity/id/685922
+• Agenda : journée d'étude ADBU « organisations de travail » le 10 décembre, séminaire Enssib le 10 décembre, Bibliogrill Bpi « droits culturels » à Lyon le 10 décembre, réunion IFLA IFLAPARL IA le 10 décembre ; club de lecture à la médiathèque Mélanie de Pourtalès le 11 décembre à 18h ; ADBS au CNAM le 17 décembre.
+
+Édition complète sur le site de la veille : https://testmedia-ems.github.io/veille-biblio/
