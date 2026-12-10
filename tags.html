@@ -1,0 +1,50 @@
+---
+layout: default
+title: "Index des tags"
+permalink: /tags/
+---
+<div class="wrap">
+
+  <nav class="themes">
+    <a href="{{ '/' | relative_url }}">🏠 Menu principal</a>
+  </nav>
+
+  <header class="site">
+    <p class="kicker">Eurométropole de Strasbourg · Service Expérimentation Innovation</p>
+    <h1>Veille bibliothèques <span class="dot">&</span> médiathèques</h1>
+    <div class="meta">
+      <span class="pill">🏷️ Index des tags</span>
+    </div>
+  </header>
+
+  <div class="notice">🏷️ <b>Index par tags :</b> cliquez sur un tag dans une édition pour arriver ici et retrouver toutes les éditions qui le comportent.</div>
+
+  <section class="theme" id="tags">
+    <div class="theme-head"><div class="bar"></div><div class="ico">🏷️</div><h2>Tous les tags <div class="hint">triés par ordre alphabétique</div></h2></div>
+    <div class="theme-body">
+      {% assign sorted_tags = site.tags | sort %}
+      <div class="tags">
+        {% for tag in sorted_tags %}
+        <a class="tag" href="#{{ tag[0] | slugify }}">{{ tag[0] }}</a>
+        {% endfor %}
+      </div>
+      {% for tag in sorted_tags %}
+      <article class="card" id="{{ tag[0] | slugify }}">
+        <div class="top"><span class="chip type-actu">Tag</span><span class="chip date">{{ tag[1] | size }} édition(s)</span></div>
+        <h3># {{ tag[0] }}</h3>
+        <ul>
+          {% for post in tag[1] %}
+          <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <span class="chip date">{{ post.date | date: "%d/%m/%Y" }}</span></li>
+          {% endfor %}
+        </ul>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+
+  <footer>
+    <p class="wordmark">Veille bibliothèques <span class="dot">&</span> médiathèques</p>
+    <p>Service Expérimentation Innovation · Eurométropole de Strasbourg.</p>
+  </footer>
+
+</div>
