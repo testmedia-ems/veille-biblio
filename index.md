@@ -23,9 +23,8 @@ title: Veille bibliothèques et médiathèques
       {% for post in sorted %}
         <article class="card">
           <div class="top"><span class="chip type-actu">Édition n°{{ post.edition }}</span><span class="chip date">{{ post.date | date: "%d/%m/%Y" }}</span></div>
-          <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+          {% assign short_title = post.title | split: " (période couverte" %}<h3><a href="{{ post.url | relative_url }}">{{ short_title[0] }}</a></h3>
           <p>{{ post.excerpt | strip_html | truncate: 220 }}</p>
-          <div class="tags">{% for tag in post.tags %}<span class="tag">{{ tag }}</span>{% endfor %}</div>
         </article>
       {% endfor %}
       </div>
