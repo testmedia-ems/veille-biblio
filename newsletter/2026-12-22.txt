@@ -2,7 +2,7 @@ Veille bibliothèques et médiathèques — édition du 22 décembre 2026 (n°13
 Fenêtre de collecte : du 15 au 21 décembre 2026 inclus (Europe/Paris).
 À lire en intégralité sur le site de la veille : https://testmedia-ems.github.io/veille-biblio/
 
-• Ministère de la Culture (16 décembre) : un cadre de référence encadre l'usage de l'IA dans les aides à la création, avec exclusion des œuvres entièrement générées par IA et obligations de transparence : https://www.culture.gouv.fr/presse/communiques-de-presse/le-ministere-de-la-culture-publie-un-cadre-de-reference-pour-definir-l-usage-de-l-intelligence-artificielle-dans-les-aides-a-la-creation
+• Ministère de la Culture (16 décembre) : un cadre de référence encadre l'IA dans les aides à la création (œuvres entièrement générées par IA exclues, transparence obligatoire) : https://www.culture.gouv.fr/presse/communiques-de-presse/le-ministere-de-la-culture-publie-un-cadre-de-reference-pour-definir-l-usage-de-l-intelligence-artificielle-dans-les-aides-a-la-creation
 
 • Abes (18 décembre) : l'indexation RAMEAU assistée par IA passe en production (V1) pour le Sudoc : https://fil.abes.fr/2026/12/18/indexation-rameau-assistee-par-ia-la-v1-entre-en-production/
 
@@ -10,12 +10,12 @@ Fenêtre de collecte : du 15 au 21 décembre 2026 inclus (Europe/Paris).
 
 • Code4Lib Journal n°62 (20 décembre) : « Static websites », les sites statiques au service des éditions numériques savantes (gratuit, open source) : https://journal.code4lib.org/
 
-• IFLA (21 décembre) : à l'IGF 2026, les bibliothèques défendent l'inclusion numérique et l'avenir des savoirs : https://www.ifla.org/news/ifla-at-igf-2026-advancing-libraries-role-in-digital-inclusion-and-the-future-of-knowledge/
+• IFLA (21 décembre) : à l'IGF 2026, les bibliothèques défendent l'inclusion numérique : https://www.ifla.org/news/ifla-at-igf-2026-advancing-libraries-role-in-digital-inclusion-and-the-future-of-knowledge/
 
-• Royaume-Uni : le CILIP (18 décembre) défend l'expertise professionnelle contre les pressions politiques sur les collections ; DCMS Libraries (21 décembre) publie un cas du National Year of Reading : https://www.cilip.org.uk/news-publications/news/professional-expertise-not-political-pressure-should-guide-library-stock-decisions/ et https://dcmslibraries.blog.gov.uk/2026/12/21/taking-libraries-into-the-heart-of-communities-during-the-national-year-of-reading/
+• Royaume-Uni : le CILIP (18 décembre) défend l'expertise professionnelle contre les pressions politiques sur les collections : https://www.cilip.org.uk/news-publications/news/professional-expertise-not-political-pressure-should-guide-library-stock-decisions/
 
 • À Strasbourg : le préavis de grève CGT dans les 34 médiathèques court jusqu'au 2 janvier 2027 inclus (déjà signalé depuis le 13 décembre) ; le bibliobus est suspendu du 22 décembre au 2 janvier, reprise le 5 janvier : https://www.strasbourg.eu/lieu/-/entity/id/348814427/bibliobus-place-de-bordeaux
 
-• Agenda : fermetures de fin d'année (Abes du 25 décembre au 3 janvier, Enssib du 18 décembre 20h au 4 janvier, BnF les 24, 25 et 31 décembre et le 1er janvier, médiathèques de Strasbourg le 25 décembre) ; 20-24 janvier 2027, Nuits de la lecture « L'enfance » : https://centrenationaldulivre.fr/actualites/les-nuits-de-la-lecture-reviennent-du-20-au-24-janvier-2027
+• Agenda : fermetures de fin d'année (Abes, Enssib, BnF, médiathèques de Strasbourg le 25 décembre) ; 20-24 janvier 2027, Nuits de la lecture « L'enfance » : https://centrenationaldulivre.fr/actualites/les-nuits-de-la-lecture-reviennent-du-20-au-24-janvier-2027
 
 Bonne lecture !
